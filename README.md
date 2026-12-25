@@ -15,7 +15,7 @@ Artwork, shaders as an artistic work, imagery and text: CC BY-NC-ND 4.0,
 see [LICENSE-ARTWORK](LICENSE-ARTWORK).
 Third-party code: [THIRD-PARTY.md](THIRD-PARTY.md).
 
-© 2026 Sinaida Krivchenko · [sinaida.eu](https://sinaida.eu)
+© 2026 Sinaida Krivchenko · [sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 This repo is a production mirror.
 
